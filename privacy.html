@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Privacy Policy: Nope Words</title>
+  <meta name="description" content="Nope Words privacy policy: no accounts, ads or analytics. Only feedback you choose to send leaves your device.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #FBF9F6; --surface: #F1EEF3; --ink: #26232B; --muted: #5F5A69; --border: #E1DCE4;
+      --accent: #8A5200; --brand: #FFB84D; --brand-ink: #26232B;
+      --round: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #26232B; --surface: #322F38; --ink: #FFFFFF; --muted: #CFCBD6; --border: #46424E; --accent: #FFB84D; }
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 100%; line-height: 1.65; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: break-word; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { opacity: 0.8; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--border); }
+    .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; gap: 10px 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--round); font-size: 1.25rem; font-weight: 800; color: var(--ink); text-decoration: none; }
+    .brand img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+    .nav-links { display: flex; gap: 22px; font-size: 0.9375rem; }
+    .nav-links a, .footer-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+    main { flex: 1; padding: 48px 0 72px; }
+    .eyebrow { font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 12px; }
+    h1 { font-family: var(--round); font-size: clamp(1.9rem, 5vw, 2.7rem); font-weight: 800; line-height: 1.18; letter-spacing: -0.015em; margin: 0 0 14px; }
+    .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 28px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 40px; }
+    .toc a { font-size: 0.875rem; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 13px; }
+    .toc a:hover { opacity: 1; border-color: var(--accent); color: var(--accent); }
+    h2 { font-family: var(--round); font-size: 1.35rem; font-weight: 700; line-height: 1.3; margin: 40px 0 10px; padding-top: 16px; border-top: 1px solid var(--border); scroll-margin-top: 24px; }
+    h2.first { margin-top: 0; }
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    details { border-bottom: 1px solid var(--border); padding: 14px 0; }
+    details:last-of-type { border-bottom: 0; }
+    summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--muted); flex-shrink: 0; font-size: 1.2rem; line-height: 1; }
+    details[open] summary::after { content: "\2212"; }
+    details p, details ul { margin: 12px 0 4px; color: var(--muted); font-size: 0.96rem; }
+    .box { margin-top: 44px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px 10px; scroll-margin-top: 24px; }
+    .box h2 { margin: 0 0 10px; padding: 0; border: 0; }
+    .box p, .box li { color: var(--muted); font-size: 0.96rem; }
+    .box strong { color: var(--ink); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; }
+    .card h3 { font-family: var(--round); font-size: 1.1rem; margin: 0 0 6px; }
+    .card p { margin: 0; font-size: 0.9375rem; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+    .btn { display: inline-block; padding: 11px 20px; border-radius: 14px; font-weight: 700; text-decoration: none; border: 1px solid var(--border); color: var(--ink); }
+    .btn-primary { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+    footer { border-top: 1px solid var(--border); padding: 26px 0; font-size: 0.875rem; color: var(--muted); }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+    .footer-links { display: flex; gap: 20px; }
+    @media (max-width: 560px) { main { padding: 34px 0 56px; } .wrap { padding: 0 18px; } .nav-links { gap: 18px; } }
+  </style>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./index.html"><img src="./apple-touch-icon.png" alt="" width="36" height="36">Nope Words</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>Your game stays with you.</h1>
+      <p class="lead">Nope Words for iPhone and iPad. Effective 26 December 2026.<br><a href="#es" lang="es">Resumen en español</a> · <a href="#fr" lang="fr">Résumé en français</a></p>
+
+      <p><strong>Nope Words has no accounts, no ads, no analytics tools and no tracking.</strong> Version 1.0 sends us nothing. A later version may let you send feedback, only if you choose to.</p>
+
+      <h2>Feedback (optional, not in version 1.0)</h2>
+      <p>Version 1.0 has no feedback box. If a later version adds it, this is how it will work.</p>
+      <ul>
+        <li>After every 20th finished game the app may ask how it could be better. You can tap <strong>Not now</strong>. Nothing is sent unless you tap <strong>Send</strong>.</li>
+        <li>What is sent: the text you write, the app version and the game language. Nothing that identifies you or your device: no name, email address, account or device ID.</li>
+        <li>It goes over an encrypted connection to our mailbox, through Google&rsquo;s service (a Google Apps Script in our Google account). Google handles it under its own privacy policy and, like any web service, sees the internet address it came from. We do not receive or keep that address.</li>
+        <li>Please don&rsquo;t write names or contact details in it. We cannot reply, because we don&rsquo;t know who wrote.</li>
+        <li>We use it only to improve the game, and keep it until we have dealt with it.</li>
+        <li>Because it is anonymous, we cannot find your message by your name. If you want it deleted, email us and describe it (roughly what you wrote and when). If we can find it, we will delete it.</li>
+      </ul>
+
+      <h2>Microphone (optional)</h2>
+      <ul>
+        <li>It listens only while a turn&rsquo;s timer is running, to spot a forbidden word or the card word.</li>
+        <li>Speech is processed on your device. Your iPhone or iPad may download Apple&rsquo;s speech files for your language once; that download contains nothing about you. Nothing is recorded, stored or sent.</li>
+        <li>Your device may ask you to allow the microphone and speech recognition. The game is complete without them.</li>
+        <li>You can turn auto-detect off in the game set-up, or withdraw permission at any time in the Settings app.</li>
+      </ul>
+
+      <h2>What stays on your device</h2>
+      <p>Your settings, group names, a game in progress, which cards you have seen and how many games you have finished. We cannot see any of it. Deleting the app deletes it. If you back up your device, your backup may include it.</p>
+
+      <h2>Apple</h2>
+      <p>Apple handles the purchase and may show its own rating box, under Apple&rsquo;s privacy policy.</p>
+
+      <h2>Children</h2>
+      <p>The app does not ask anyone, including children, for personal information. If a child has sent us personal information, a parent can email us, describe it, and we will delete it if we can find it.</p>
+
+      <h2>This website and email</h2>
+      <p>These pages use no cookies, trackers or outside resources. The company hosting them may keep ordinary server logs. If you email us, we use your address and message only to answer you, and delete them if you ask.</p>
+
+      <h2>Changes and contact</h2>
+      <p>Changes will appear on this page with a new date. Contact: <a href="mailto:draftwell.apps@gmail.com">draftwell.apps@gmail.com</a></p>
+
+      <section class="box" id="es" lang="es">
+        <h2>Política de privacidad (resumen en español)</h2>
+        <p><strong>Sin cuentas, sin anuncios, sin herramientas de analítica y sin rastreo.</strong> La versión 1.0 no nos envía nada. Una versión posterior podrá permitirte enviar comentarios, solo si tú quieres.</p>
+        <p><strong>Comentarios (opcional, no disponible en la versión 1.0):</strong> cada 20 partidas terminadas, la app puede preguntarte cómo mejorar. No se envía nada si no tocas <strong>Enviar</strong>. Se envían tu texto, la versión de la app y el idioma, sin correo ni ningún dato que identifique a ti o a tu dispositivo. Llegan a nuestro buzón a través de un servicio de Google, que, como cualquier servicio web, ve la dirección de internet de origen; nosotros no la recibimos. No incluyas nombres ni datos de contacto. Los guardamos hasta haberlos atendido. Al ser anónimos, solo podemos borrar un mensaje si nos lo describes y conseguimos encontrarlo.</p>
+        <p><strong>Micrófono (opcional):</strong> escucha solo mientras corre el tiempo de un turno, en tu dispositivo, para detectar una palabra prohibida o la palabra de la carta. El dispositivo puede descargar una vez los archivos de voz de Apple para tu idioma. No se graba, no se guarda y no se envía nada. El juego está completo sin él. Puedes desactivarlo en la preparación de la partida o retirar el permiso en Ajustes.</p>
+        <p><strong>En tu dispositivo</strong> se quedan los ajustes, los nombres de los grupos, la partida en curso, las cartas vistas y el número de partidas terminadas. Se borran al eliminar la app; tus copias de seguridad pueden incluirlos.</p>
+        <p>Apple gestiona la compra y el cuadro de valoración. Si nos escribes, usamos tu correo solo para responderte y lo borramos si lo pides. Contacto: <a href="mailto:draftwell.apps@gmail.com">draftwell.apps@gmail.com</a></p>
+      </section>
+
+      <section class="box" id="fr" lang="fr">
+        <h2>Politique de confidentialité (résumé en français)</h2>
+        <p><strong>Pas de compte, de publicité, d’outil de mesure d’audience ni de suivi.</strong> La version 1.0 ne nous envoie rien. Une version ultérieure pourra permettre d’envoyer un avis, seulement si vous le souhaitez.</p>
+        <p><strong>Avis (facultatif, absent de la version 1.0) :</strong> toutes les 20 parties terminées, l’application peut demander comment s’améliorer. Rien n’est envoyé sans toucher <strong>Envoyer</strong>. Sont envoyés votre texte, la version de l’application et la langue, sans adresse e-mail ni rien qui vous identifie, vous ou votre appareil. Le message arrive dans notre boîte par un service de Google qui, comme tout service web, voit l’adresse internet d’origine ; nous ne la recevons pas. N’indiquez ni nom ni coordonnées. Nous le gardons jusqu’à l’avoir traité. Comme il est anonyme, nous ne pouvons le supprimer que si vous le décrivez et que nous le retrouvons.</p>
+        <p><strong>Micro (facultatif) :</strong> il n’écoute que pendant le chrono d’un tour, sur votre appareil, pour repérer un mot interdit ou le mot de la carte. L’appareil peut télécharger une fois les fichiers vocaux d’Apple pour votre langue. Rien n’est enregistré, conservé ni envoyé. Le jeu est complet sans lui. Vous pouvez le désactiver dans la préparation de la partie ou retirer l’autorisation dans Réglages.</p>
+        <p><strong>Restent sur votre appareil</strong> les réglages, les noms des équipes, la partie en cours, les cartes vues et le nombre de parties terminées. Ils sont effacés avec l’application ; vos sauvegardes peuvent les contenir.</p>
+        <p>Apple gère l’achat et la demande d’avis. Si vous nous écrivez, votre adresse sert uniquement à vous répondre et nous l’effaçons sur demande. Contact : <a href="mailto:draftwell.apps@gmail.com">draftwell.apps@gmail.com</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Nope Words. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

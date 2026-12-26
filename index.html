@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Nope Words: a party word game for iPhone and iPad</title>
+  <meta name="description" content="Describe the word without saying its six forbidden words. A party game for 2 to 4 groups on one iPhone or iPad. No ads, no accounts, works offline.">
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root {
+      --bg: #FBF9F6; --surface: #F1EEF3; --ink: #26232B; --muted: #5F5A69; --border: #E1DCE4;
+      --accent: #8A5200; --brand: #FFB84D; --brand-ink: #26232B;
+      --round: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #26232B; --surface: #322F38; --ink: #FFFFFF; --muted: #CFCBD6; --border: #46424E; --accent: #FFB84D; }
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 100%; line-height: 1.65; -webkit-font-smoothing: antialiased; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; overflow-wrap: break-word; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { opacity: 0.8; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: 100%; max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--border); }
+    .nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; gap: 10px 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-family: var(--round); font-size: 1.25rem; font-weight: 800; color: var(--ink); text-decoration: none; }
+    .brand img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+    .nav-links { display: flex; gap: 22px; font-size: 0.9375rem; }
+    .nav-links a, .footer-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+    main { flex: 1; padding: 48px 0 72px; }
+    .eyebrow { font-size: 0.8125rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin: 0 0 12px; }
+    h1 { font-family: var(--round); font-size: clamp(1.9rem, 5vw, 2.7rem); font-weight: 800; line-height: 1.18; letter-spacing: -0.015em; margin: 0 0 14px; }
+    .lead { font-size: 1.1rem; color: var(--muted); margin: 0 0 28px; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 40px; }
+    .toc a { font-size: 0.875rem; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 6px 13px; }
+    .toc a:hover { opacity: 1; border-color: var(--accent); color: var(--accent); }
+    h2 { font-family: var(--round); font-size: 1.35rem; font-weight: 700; line-height: 1.3; margin: 40px 0 10px; padding-top: 16px; border-top: 1px solid var(--border); scroll-margin-top: 24px; }
+    h2.first { margin-top: 0; }
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    details { border-bottom: 1px solid var(--border); padding: 14px 0; }
+    details:last-of-type { border-bottom: 0; }
+    summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; color: var(--muted); flex-shrink: 0; font-size: 1.2rem; line-height: 1; }
+    details[open] summary::after { content: "\2212"; }
+    details p, details ul { margin: 12px 0 4px; color: var(--muted); font-size: 0.96rem; }
+    .box { margin-top: 44px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 22px 24px 10px; scroll-margin-top: 24px; }
+    .box h2 { margin: 0 0 10px; padding: 0; border: 0; }
+    .box p, .box li { color: var(--muted); font-size: 0.96rem; }
+    .box strong { color: var(--ink); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 22px; }
+    .card h3 { font-family: var(--round); font-size: 1.1rem; margin: 0 0 6px; }
+    .card p { margin: 0; font-size: 0.9375rem; color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+    .btn { display: inline-block; padding: 11px 20px; border-radius: 14px; font-weight: 700; text-decoration: none; border: 1px solid var(--border); color: var(--ink); }
+    .btn-primary { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+    footer { border-top: 1px solid var(--border); padding: 26px 0; font-size: 0.875rem; color: var(--muted); }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+    .footer-links { display: flex; gap: 20px; }
+    @media (max-width: 560px) { main { padding: 34px 0 56px; } .wrap { padding: 0 18px; } .nav-links { gap: 18px; } }
+  </style>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./index.html"><img src="./apple-touch-icon.png" alt="" width="36" height="36">Nope Words</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./index.html" aria-current="page">Overview</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p class="eyebrow">For iPhone &amp; iPad</p>
+      <h1>Say it without saying it.</h1>
+      <p class="lead">Describe the word on the card so your group says it, without using any of its six forbidden words. One shared iPhone or iPad is all you need.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./support.html">How to play &amp; help</a>
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+      </div>
+
+      <h2>Made for a room full of people</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Your rules</h3>
+          <p>2 to 4 groups, 1 to 10 rounds, turns of 10 to 180 seconds. A skipped card costs half a point or nothing.</p>
+        </article>
+        <article class="card">
+          <h3>Cards with pictures</h3>
+          <p>7 categories. 1,000 cards in English, more than 990 each in Spanish and French, written for each language.</p>
+        </article>
+        <article class="card">
+          <h3>Optional microphone</h3>
+          <p>It can spot a forbidden word on the device and mark it on the card. It never changes the score, and the game is complete without it.</p>
+        </article>
+        <article class="card">
+          <h3>Easy to read</h3>
+          <p>Larger or smaller text from any screen, portrait or landscape, and a split screen for playing face to face.</p>
+        </article>
+      </div>
+
+      <h2>Simple and private</h2>
+      <p>One-time purchase. No ads, no in-app purchases, no accounts, no analytics tools. It plays with no internet connection. Version 1.0 sends us nothing. <a href="./privacy.html">Read the Privacy Policy</a>.</p>
+      <p>Card pictures: Microsoft Fluent emoji (MIT licence).</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>&copy; 2026 Nope Words. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
